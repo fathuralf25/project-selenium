@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-10-23T03:28:11.372001" rpa="false" schemaversion="5">
+<suite id="s1" name="Search" source="d:\PROJECT SELENIUM\Robot Framework\search.robot">
+<test id="s1-t1" name="Google Search Shows Results" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-23T03:28:14.760760" level="INFO">Opening browser 'chrome' to base url 'https://www.google.com'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-23T03:28:14.732747" elapsed="28.125738"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-10-23T03:28:42.872015" elapsed="1.906864"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-23T03:28:44.781486" level="INFO">Typing text 'Robot Framework' into text field 'name=q'.</msg>
+<arg>name=q</arg>
+<arg>${QUERY}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-23T03:28:44.780087" elapsed="0.420399"/>
+</kw>
+<kw name="Wait Until Element Is Visible name=btnK">
+<msg time="2025-10-23T03:28:45.209366" level="FAIL">No keyword with name 'Wait Until Element Is Visible name=btnK' found. Did you try using keyword 'SeleniumLibrary.Wait Until Element Is Visible' and forgot to use enough whitespace between keyword and arguments?</msg>
+<arg>${WAIT}</arg>
+<status status="FAIL" start="2025-10-23T03:28:45.209068" elapsed="0.001059">No keyword with name 'Wait Until Element Is Visible name=btnK' found. Did you try using keyword 'SeleniumLibrary.Wait Until Element Is Visible' and forgot to use enough whitespace between keyword and arguments?</status>
+</kw>
+<kw name="Click Button name=btnK">
+<status status="NOT RUN" start="2025-10-23T03:28:45.229690" elapsed="0.000339"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Robot Framework</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2025-10-23T03:28:45.246220" elapsed="0.000259"/>
+</kw>
+<kw name="Sleep 10s">
+<status status="NOT RUN" start="2025-10-23T03:28:45.275872" elapsed="0.000259"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2025-10-23T03:28:45.287485" elapsed="0.000293"/>
+</kw>
+<doc>Buka Google</doc>
+<status status="FAIL" start="2025-10-23T03:28:14.727728" elapsed="30.562981">No keyword with name 'Wait Until Element Is Visible name=btnK' found. Did you try using keyword 'SeleniumLibrary.Wait Until Element Is Visible' and forgot to use enough whitespace between keyword and arguments?</status>
+</test>
+<status status="FAIL" start="2025-10-23T03:28:11.530649" elapsed="33.765250"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Search" id="s1" pass="0" fail="1" skip="0">Search</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

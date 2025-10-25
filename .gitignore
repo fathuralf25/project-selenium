@@ -1,0 +1,22 @@
+# Compiled source
+*.class
+*.jar
+*.war
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Java build folders
+/bin/
+/target/
+
+# Virtual environment
+venv/
+.env/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
